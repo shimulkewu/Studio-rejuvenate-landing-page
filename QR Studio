@@ -1,0 +1,30 @@
+from reportlab.pdfgen import canvas
+from reportlab.lib.pagesizes import A4
+
+# PDF file path
+file_path_template = "/mnt/data/studio_rejuvenate_qr_template_fixed.pdf"
+
+# Create a PDF canvas
+c = canvas.Canvas(file_path_template, pagesize=A4)
+width, height = A4
+
+# Draw title: Studio Rejuvenate + Premium Beauty Salon
+c.setFont("Helvetica-Bold", 28)
+c.drawCentredString(width/2, height - 100, "🌿 Studio Rejuvenate 🌿")
+c.setFont("Helvetica", 22)
+c.drawCentredString(width/2, height - 140, "🌸 Premium Beauty Salon 🌸")
+
+# Draw placeholder box for QR code
+qr_box_size = 300
+c.rect((width - qr_box_size)/2, height/2 - qr_box_size/2, qr_box_size, qr_box_size)
+c.setFont("Helvetica-Oblique", 14)
+c.drawCentredString(width/2, height/2 - qr_box_size/2 - 20, "Place your QR code here")
+
+# Draw placeholder for website/info below QR code
+c.setFont("Helvetica", 16)
+c.drawCentredString(width/2, height/2 - qr_box_size/2 - 50, "www.studiorejuvenatebd.com")
+
+# Save PDF
+c.save()
+
+file_path_template

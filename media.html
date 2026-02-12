@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media|Studio Rejuvenate</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .media-section {
+            padding: 50px 5%;
+            text-align: center;
+            background: #fff;
+        }
+        .media-section h2 {
+            font-size: 1em;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            border-bottom: 2px dotted #f98612;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .media-card {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: #fefefe;
+        }
+        .media-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        .media-card img, .media-card iframe {
+            width: 100%;
+            height: 250px; /* Standard height for media visibility */
+            display: block;
+            object-fit: cover;
+        }
+        .media-content {
+            padding: 20px;
+        }
+        .media-content h4 {
+            font-size: 1 em;
+            color: #34495e;
+            margin-bottom: 10px;
+        }
+        .media-content p {
+            font-size: 0.8em;
+            color: #7f8c8d;
+        }
+    </style>
+    </head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/Logo.jpg" alt="Studio Rejuvenate Logo">
+            <a href="index.html"></a>
+        </div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricelist.html">Price List</a></li>
+          <li><a href="promotions.html">Promotions</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <form class="register-form" action="" method="post">
+            <button type="submit"><a href="#" class="nav-item-login">Login</a>
+            <button type="submit"><a href="#" class="nav-item-register">Register</a>
+            </button>
+        </form>
+      </nav>
+
+<section class="media-section">
+    <h2>Our Latest Work & Media</h2>
+    <div class="media-grid">
+        
+        <div class="media-card">
+            <img src="images/bridal1.jpg" alt="Before and After Treatment 1">
+            <div class="media-content">
+                <h4>Client Transformation</h4>
+                <p>A stunning result from our signature Bridal makeup. See the difference!</p>
+            </div>
+        </div>
+
+        <div class="media-card">
+            <iframe 
+                src="https://www.youtube.com/embed/VIDEO_ID?rel=0" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+            <div class="media-content">
+                <h4>Studio Tour & Welcome</h4>
+                <p>Take a quick tour of Studio Rejuvenate and meet our team.</p>
+            </div>
+        </div>
+
+        <div class="media-card">
+            <img src="images/hairstyle.jpg" alt="Focus on Laser Treatment">
+            <div class="media-content">
+                <h4>New Laser Technology</h4>
+                <p>Showcasing our state-of-the-art equipment for painless procedures.</p>
+            </div>
+        </div>
+
+        <div class="media-card">
+            <iframe 
+                src="https://www.youtube.com/embed/VIDEO_ID_2?rel=0" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+            <div class="media-content">
+                <h4>HydraFacial Demonstration</h4>
+                <p>Watch a live demonstration of our most popular HydraFacial service.</p>
+            </div>
+        </div>
+        
+        </div>
+</section>
+<section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="home.html"><i class="fas fa-angle-right"></i>Home</a>
+                <a href="about.html"><i class="fas fa-angle-right"></i>About</a>
+                <a href="services.html"><i class="fas fa-angle-right"></i>Services</a>
+                <a href="procelist.html"><i class="fas fa-angle-right"></i>Price list</a>
+                <a href="promotions.html"><i class="fas fa-angle-right"></i>Promotions</a>
+                <a href="media.html"><i class="fas fa-angle-right"></i>Media</a>
+                <a href="contact.html"><i class="fas fa-angle-right"></i>Contact Us</a>
+            </div>
+    
+            <div class="box">
+                <h3>extra links</h3>
+                <a href="#"><i class="fas fa-angle-right"></i>ask question</a>
+                <a href="#"><i class="fas fa-angle-right"></i>about us</a>
+                <a href="#"><i class="fas fa-angle-right"></i>privacy policy</a>
+                <a href="#"><i class="fas fa-angle-right"></i>terms of use</a>
+            </div>
+    
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"><i class="fas fa-phone"></i> +880-168-4240-286</a>
+                <a href="#"><i class="fas fa-phone"></i> +880-1770050997</a>
+                <a href="#"><i class="fas fa-envelope"></i> studiorejuvenatebd@gmail.com</a>
+                <a href="#"><i class="fas fa-map"></i> mohammadpur - dhaka - 1207</a>
+            </div>
+    
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"><i class="fab fa-facebook-f"></i> facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i> twitter</a>
+                <a href="#"><i class="fab fa-instagram"></i> instagram</a>
+                <a href="#"><i class="fab fa-linkedin"></i> linkedin</a>
+            </div>
+        </div>
+        <div class="credit">created by <span>shimul. full stake web designer</span> | all rights reserved!</div>
+    </section> 
+    <div id="registerModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3>Client Intake</h3>
+      <form id="registerForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+  
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+  
+        <label for="service">Service</label>
+        <input type="text" id="service" required>
+  
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formMsg" style="color: green; display: none;">Thank thank you! We'll contact you shortly.</p>
+    </div>
+</div>
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeLoginModal()">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <label for="loginPhone">Phone</label>
+        <input type="tel" id="loginPhone" required>
+        <button type="submit">Login</button>
+      </form>
+      <p id="loginMsg" style="color: red; display: none;">Phone number not found. Please register first.</p>
+    </div>
+</div>
+  
+    <script>
+        // Open Register Modal
+        document.querySelector('.nav-item-register')?.addEventListener('click', function (e) {
+          e.preventDefault();
+          document.getElementById('registerModal').style.display = 'block';
+        });
+      
+        // Open Login Modal
+        document.querySelector('.nav-item-login')?.addEventListener('click', function (e) {
+          e.preventDefault();
+          document.getElementById('loginModal').style.display = 'block';
+        });
+      
+        function closeModal() {
+          document.getElementById('registerModal').style.display = 'none';
+        }
+      
+        function closeLoginModal() {
+          document.getElementById('loginModal').style.display = 'none';
+        }
+      
+        window.onclick = function (event) {
+          if (event.target === document.getElementById('registerModal')) closeModal();
+          if (event.target === document.getElementById('loginModal')) closeLoginModal();
+        };
+      
+        // Save to localStorage on Register
+        document.getElementById('registerForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('name').value.trim();
+          const phone = document.getElementById('phone').value.trim();
+          const service = document.getElementById('service').value.trim();
+      
+          const userData = { name, phone, service };
+          localStorage.setItem('studioUser', JSON.stringify(userData));
+          document.getElementById('formMsg').style.display = 'block';
+          this.reset();
+          setTimeout(() => {
+            closeModal();
+            updateNavbar();
+          }, 2000);
+        });
+      
+        // Login Check
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          const phone = document.getElementById('loginPhone').value.trim();
+          const saved = JSON.parse(localStorage.getItem('studioUser'));
+          if (saved && saved.phone === phone) {
+            document.getElementById('loginMsg').style.display = 'none';
+            setTimeout(() => {
+              closeLoginModal();
+              updateNavbar();
+            }, 500);
+          } else {
+            document.getElementById('loginMsg').style.display = 'block';
+          }
+        });
+      
+        // Navbar update (Welcome + Logout)
+        function updateNavbar() {
+          const user = JSON.parse(localStorage.getItem('studioUser'));
+          const nav = document.querySelector('nav');
+          if (user) {
+            document.querySelector('.nav-item-register').style.display = 'none';
+            document.querySelector('.nav-item-login').style.display = 'none';
+      
+            // If not already present
+            if (!document.querySelector('.nav-item-logout')) {
+              const welcome = document.createElement('span');
+              welcome.textContent = `Welcome, ${user.name}`;
+              welcome.style.marginRight = '10px';
+              welcome.style.color = '#fff';
+      
+              const logout = document.createElement('a');
+              logout.href = '#';
+              logout.textContent = 'Logout';
+              logout.className = 'nav-item-logout';
+              logout.style.color = '#fff';
+              logout.style.marginLeft = '10px';
+      
+              logout.onclick = function (e) {
+                e.preventDefault();
+                localStorage.removeItem('studioUser');
+                location.reload(); // reload to restore nav
+              };
+      
+              const rightSection = document.createElement('div');
+              rightSection.style.float = 'right';
+              rightSection.appendChild(welcome);
+              rightSection.appendChild(logout);
+              nav.appendChild(rightSection);
+            }
+          }
+        }
+      
+        // Load on page start
+        document.addEventListener('DOMContentLoaded', updateNavbar);
+      </script>    
+</body>
+</html>
